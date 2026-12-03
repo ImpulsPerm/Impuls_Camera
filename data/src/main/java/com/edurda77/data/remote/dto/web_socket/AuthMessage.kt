@@ -1,0 +1,15 @@
+package com.edurda77.data.remote.dto.web_socket
+
+
+import com.google.gson.annotations.SerializedName
+
+data class AuthMessage(
+    @SerializedName("auth")
+    val auth: String,
+    @SerializedName("f")
+    val f: String,
+    @SerializedName("ke")
+    val ke: String,
+    @SerializedName("uid")
+    val uid: String
+)

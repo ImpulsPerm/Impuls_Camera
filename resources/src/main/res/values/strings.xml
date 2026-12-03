@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">Video.Kvadroks</string>
+
+    <string name="email_required">Email *</string>
+    <string name="password_required">Пароль *</string>
+    <string name="enter">ВХОД</string>
+
+
+    <string name="event_move">Движение</string>
+    <string name="event_stop">Остановка</string>
+    <string name="event_on">Включено</string>
+    <string name="event_off">Отключено</string>
+    <string name="no_internet">Отсутствует интернет</string>
+    <string name="server_error">Ошибка сервера</string>
+    <string name="unknown_error">Незивестная ошибка</string>
+    <string name="email_empty">Email не может быть пустым</string>
+    <string name="email_unvalid">Неправильный email</string>
+    <string name="error_autorization">Ошибка авторизации</string>
+    <string name="not_data">Нет данных</string>
+    <string name="password_blank">Пароль не может быть пустым</string>
+    <string name="user_disabled">Пользователь неактивен</string>
+    <string name="not_unique_id">Неверный запрос</string>
+    <string name="name_is_blank">Имя не может быть пустым</string>
+    <string name="unique_id_is_blank">Идентификатор не может быть пустым</string>
+    <string name="read_error_data">Ошибка чтения локальных данных</string>
+    <string name="camera">Камера:</string>
+    <string name="search">Поиск</string>
+
+    <string name="last_hour">За час</string>
+    <string name="last_day">За сутки</string>
+    <string name="last_three_days">За трое суток</string>
+    <string name="last_week">За неделю</string>
+    <string name="last_month">За месяц:</string>
+    <string name="custom_period">Выбранный период</string>
+
+    <string name="from">С</string>
+    <string name="to">По</string>
+    <string name="applay">Применить</string>
+    <string name="sure_exit">Действительно выйти?</string>
+    <string name="cancel">Отмена</string>
+    <string name="ok">Ок</string>
+
+    <string name="access_record">Доступ к записи нужен для сохранения видеофайлов</string>
+    <string name="access_notification">Доступ нужен для показа уведомлений</string>
+    <string name="important_access">Пожалуйста предоставьте необходмимые доступы</string>
+    <string name="get_access">Предоставить доступ</string>
+    <string name="load_file_error">Ошибка загрузки файла</string>
+
+    <string name="loading">Загрузка</string>
+    <string name="speed">Скорость</string>
+    <string name="url_copied">Скопировано в буфер</string>
+    <string name="access_update">Доступно обновление</string>
+    <string name="is_update">Обновить</string>
+    <string name="current_version">Текущая версия</string>
+    <string name="left_menu">Выпадающее меню</string>
+    <string name="top_menu">Верхнее меню</string>
+    <string name="exit_from_account">Выход из аккаунта</string>
+    <string name="menu">Меню</string>
+    <string name="choose_group">Выберете группу</string>
+    <string name="choose_group_for_see">Выберите группу камер для просмотра</string>
+
+    <string-array name="settings_screen">
+        <item>Во весь экран</item>
+        <item>4:3</item>
+        <item>16:9</item>
+    </string-array>
+
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "420778557530",
+    "project_id": "impuls-camera",
+    "storage_bucket": "impuls-camera.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:420778557530:android:8cfdae1776a0a97595d863",
+        "android_client_info": {
+          "package_name": "com.edurda77.impulscamera"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW6s2AOaF8d5wW27WN11tjHd84tBEtJrY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
